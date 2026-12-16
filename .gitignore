@@ -1,0 +1,4 @@
+target/
+*.db
+academico.txt
+nbproject/private/
